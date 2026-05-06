@@ -6,7 +6,7 @@ public class MovementModule : MonoBehaviour, IPlayerModule
     [Header("Movement Settings")]
     [SerializeField] private float moveSpeed = 5f;
     
-    public void Initialize() { /* Khởi tạo Rigidbody... */ }
+    public void Initialize()
 
     public void HandleUpdate()
     {
